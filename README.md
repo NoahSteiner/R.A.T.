@@ -1,5 +1,5 @@
 # R.A.T. -releases
-Rat Assistance Terminal downloads for the Hull Rats org (releases only; the app needs a Hull Rats account)
+Rat Assistance Terminal downloads for the Hull Rats org (releases only; the app needs a Hull Rats account) both on Windows and Linux systems
 You just need the .exe file, then the app updates it self which each new release.
 The app encompasses the whole functionality of the Website while syncing up with it as well, so you dont loose anything you do on the website and vise versa. But in addition it is adding some new features like:
 - In game overlay - with customizable information
